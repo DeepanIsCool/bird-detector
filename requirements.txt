@@ -1,0 +1,11 @@
+# Bird Detector – Python Dependencies
+# Install via: pip install -r requirements.txt
+# (prefer setup.sh which handles system packages + venv)
+
+ultralytics>=8.3.0
+flask>=3.0.0
+sahi>=0.11.20
+numpy
+opencv-python-headless
+# picamera2 is installed system-wide via apt on Pi OS Bookworm
+# If on a non-Pi system: pip install picamera2
